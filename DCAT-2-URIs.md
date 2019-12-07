@@ -1,3 +1,11 @@
+All DCAT 2 URIs 
+
+* Source:  
+https://w3c.github.io/dxwg/dcat/rdf/dcat.ttl
+* Referenced at:  
+Data Catalog Vocabulary (DCAT) - Version 2  
+https://www.w3.org/TR/2019/PR-vocab-dcat-2-20191119/
+
 ```
 132
 
